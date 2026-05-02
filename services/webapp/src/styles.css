@@ -1,0 +1,202 @@
+:root {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  color: #111;
+  background: #f6f7fb;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.brand {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e7e9f0;
+  border-radius: 12px;
+  padding: 12px;
+  margin: 12px 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.spaceBetween {
+  justify-content: space-between;
+  width: 100%;
+}
+
+.input {
+  border: 1px solid #d7dbe7;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #fff;
+  flex: 1;
+}
+
+textarea.input {
+  resize: vertical;
+}
+
+.label {
+  display: block;
+  margin: 10px 0 6px;
+  color: #333;
+  font-size: 13px;
+}
+
+.btn {
+  border: 1px solid #d7dbe7;
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #f2f4fa;
+}
+
+.btn-primary {
+  border-color: #1d4ed8;
+  background: #1d4ed8;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #1b47c2;
+}
+
+.btn-danger {
+  border-color: #b91c1c;
+  background: #b91c1c;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background: #a21717;
+}
+
+.muted {
+  color: #6b7280;
+  margin: 8px 0;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.listItem {
+  text-align: left;
+  background: #fff;
+  border: 1px solid #e7e9f0;
+  border-radius: 12px;
+  padding: 12px;
+  cursor: pointer;
+}
+
+.listItem:hover {
+  background: #f2f4fa;
+}
+
+.listRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border: 1px solid #e7e9f0;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.listTitle {
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  border: 1px solid #d7dbe7;
+  background: #fff;
+  border-radius: 999px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.chipOn {
+  border-color: #1d4ed8;
+  background: #e8efff;
+}
+
+.badge {
+  font-size: 12px;
+  border: 1px solid #d7dbe7;
+  background: #fff;
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+
+.badgeOk {
+  border-color: #047857;
+  background: #d1fae5;
+}
+
+.activityRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid #eef0f6;
+}
+
+.activityRow:first-of-type {
+  border-top: none;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
